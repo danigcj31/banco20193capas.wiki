@@ -3,8 +3,8 @@
 - [Antes](https://drive.google.com/open?id=1do3yECmwCXalAA7p3NeCJaxrlAlijdpQ)
 - [Después](https://drive.google.com/open?id=1edfUv8Vp7jDxbMPMDMfpAIbT-C4NxarQ)
 ### JaCoCo
-- [Antes](https://drive.google.com/open?id=1Uvk3OdmidkwhbcJt54XgGD91_DZ_cleb)
-- [Después](https://drive.google.com/open?id=1M47kzVXVPE4klUOAloEKufdC_VpakaoR)
+- [Antes](https://drive.google.com/open?id=1Uvk3OdmidkwhbcJt54XgGD91_DZ_cleb) (65% cobertura)
+- [Después](https://drive.google.com/open?id=1M47kzVXVPE4klUOAloEKufdC_VpakaoR) (80& cobertura)
 
 ***
 
